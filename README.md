@@ -20,7 +20,7 @@ OpenScan collects no data. It has no accounts, analytics, ads or network access,
 ## Support
 
 - Help and common questions: <https://revtechdynamics.com/openscan/support/>
-- Email: founder@revtechdynamics.com
+- Email: openscan@revtechdynamics.com
 - Bugs and feature requests: open an issue in this repository. Please don't attach scans that contain personal information.
 
 ## About this repository
