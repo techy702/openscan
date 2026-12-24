@@ -23,6 +23,15 @@ OpenScan collects no data. It has no accounts, analytics, ads or network access,
 - Email: openscan@revtechdynamics.com
 - Bugs and feature requests: open an issue in this repository. Please don't attach scans that contain personal information.
 
+## Support development
+
+If you find this project useful and would like to support its continued development, any contribution is greatly appreciated. Contributions help cover hardware, computing costs, development tools and future updates.
+
+- Buy Me a Coffee: https://buymeacoffee.com/revtechdynamics
+- PayPal: https://paypal.me/techy702
+
+Contributions are completely optional. Reporting bugs, suggesting features or starring the repository are just as appreciated.
+
 ## About this repository
 
 This repository is OpenScan's public home for news, bug reports and feature requests. It does not contain the app's source code.
