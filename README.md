@@ -31,7 +31,7 @@ Plus owners can upgrade to Pro for $4.99. Prices are for the US App Store and ma
 
 ## Privacy
 
-OpenScan collects no data. It has no accounts, analytics or ads, and no networking code of its own. The only connections are made by Apple's StoreKit to the App Store, to load prices and handle purchases, restores and offer codes. Read the [privacy policy](https://revtechdynamics.com/openscan/privacy/).
+OpenScan collects no data, no tracking and we never see your scans. It has no accounts, analytics or ads, and no networking code of its own. Read the [privacy policy](https://revtechdynamics.com/openscan/privacy/).
 
 ## Support
 
